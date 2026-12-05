@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Observations | 4MIDABLE-HR</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap site-nav" aria-label="Main navigation">
+      <a class="brand" href="index.html">4MIDABLE-HR</a>
+      <ul><li><a href="index.html">Home</a></li><li><a href="science.html">Science</a></li><li><a href="observations.html" aria-current="page">Observations</a></li><li><a href="team.html">Team</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="banner"><h1 class="wrap">Observations</h1></div>
+    <div class="wrap page">
+  <section class="feature-section" aria-labelledby="target-selection">
+    <h2 id="target-selection">Target selection</h2>
+    <div class="figure-row">
+      <figure>
+        <img src="assets/observations-kiel-diagram.png" alt="Density of 4MIDABLE-HR targets in effective temperature and surface gravity, showing the main sequence and giant branch" width="1599" height="1639" loading="lazy">
+        <figcaption>Kiel diagram of the 4MIDABLE-HR input catalogue, showing effective temperature and surface gravity. <a href="https://arxiv.org/abs/2611.35043">Bergemann et al. 2026</a>, Figure 11 (bottom).</figcaption>
+      </figure>
+      <div>
+        <p>The 4MIDABLE-HR input catalogue contains about 3.6 million stars. The baseline selection uses Gaia DR3 positions and photometry and covers about 28,000 square degrees, from −80° to +5° in declination, across all right ascensions. Targets span an approximate Gaia magnitude range of <i>G</i> = 7.5–17.5. The catalogue includes a wide range of spectral types and evolutionary stages, from main-sequence stars to red giants.</p>
+        <p>About 78% of the targets are in the two main samples, designed to map the structure and chemical evolution of the Galactic disc and bulge. The remaining targets extend the survey to specific stellar populations and fields, including stars with complementary observations from other facilities. Individual sub-surveys use selection criteria suited to their science goals.</p>
+        <p>The two main samples, <strong>Main disk and bulge (S0401)</strong> and <strong>Z-complete disk (S0402)</strong>, use cuts in Gaia apparent and absolute magnitude, together with spatial criteria for S0401 and an extinction cut for S0402. The other samples use criteria tailored to their science goals, such as the availability and quality of complementary observations. For population studies, the selection function should therefore be evaluated separately for each sub-survey, accounting for which catalogue targets were actually observed.</p>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="sky-coverage">
+    <h2 id="sky-coverage">Sky coverage</h2>
+    <figure class="coverage-map">
+      <img src="assets/observations-footprint-equatorial.png" alt="S4 targets in right ascension and declination, grouped in hexagons the size of the 4MOST field of view" width="1600" height="1229" loading="lazy">
+      <figcaption>Sky distribution of 4MIDABLE-HR targets in right ascension and declination. The hexagons show the size of the 4MOST field of view. Colours show target density, with a separate scale for each sub-survey. <a href="https://arxiv.org/abs/2611.35043">Bergemann et al. 2026</a>, Figure 1 (right).</figcaption>
+    </figure>
+  </section>
+  <section aria-labelledby="sub-surveys"><h2 id="sub-surveys">Sub-surveys</h2>
+    <div class="subsurvey-profiles">
+      <p>Counts are from the 17 April 2025 input catalogue export. See Section 5 and Table 1 of <a href="https://arxiv.org/abs/2611.35043">Bergemann et al. 2026</a> for full selection criteria.</p>
+      <div class="subsurvey-list">
+      <article id="S0401">
+        <h3>Main disk and bulge <span>(S0401)</span></h3>
+        <p class="subsurvey-count">2,002,924 catalogue targets</p>
+        <p>Gaia-selected stars, mostly red giants and red clump stars, span the 4MOST footprint. Their chemistry and motions will help reconstruct how the Milky Way’s disk and bulge formed and evolved.</p>
+        <p><strong>Selection.</strong> Gaia DR3 targets with 13.5 &lt; <i>G</i> &lt; 16 and absolute magnitude <i>M</i><sub>G</sub> &lt; 2, subject to spatial and extinction cuts.</p>
+      </article>
+      <article id="S0402">
+        <h3>Z-complete disk <span>(S0402)</span></h3>
+        <p class="subsurvey-count">842,159 catalogue targets</p>
+        <p>High signal-to-noise blue spectra reveal weak lines from elements heavier than iron, including barium and gadolinium. Mapping these elements across the disk will help trace how they were produced and how they enriched the Galaxy.</p>
+        <p><strong>Selection.</strong> 11.5 &lt; <i>G</i> &lt; 13.5, 2 &lt; <i>M</i><sub>G</sub> &lt; 6, and reddening <i>E</i>(<i>B</i> − <i>V</i>) &lt; 0.6.</p>
+      </article>
+      <article id="S0403">
+        <h3>Deep bulge <span>(S0403)</span></h3>
+        <p class="subsurvey-count">66,468 catalogue targets</p>
+        <p>Long exposures target faint red giants and red clump stars in the inner Galaxy. Their chemistry and motions can distinguish overlapping stellar populations and help search for some of the Milky Way’s earliest stars. The programme includes about 1,500 red giants in the innermost bulge, overlapping the planned footprint of the Roman Galactic Bulge Time-Domain Survey.</p>
+        <p><strong>Selection.</strong> Red giant branch and red clump stars with 16 &lt; <i>G</i> &lt; 17.5 in the southern inner bulge and the Roman overlap field.</p>
+      </article>
+      <article id="S0404">
+        <h3>Cepheids <span>(S0404)</span></h3>
+        <p class="subsurvey-count">2,687 catalogue targets</p>
+        <p>Classical Cepheids trace recent chemical enrichment across the thin disk and its warp. Type II and anomalous Cepheids trace older and intermediate-age populations in the Galactic spheroid.</p>
+        <p><strong>Selection.</strong> Known classical, Type II, anomalous and dwarf Cepheids. Table 1 gives <i>G</i> = 10.8–16.4 for 95% of the sample.</p>
+      </article>
+      <article id="S0405">
+        <h3>eROSITA <span>(S0405)</span></h3>
+        <p class="subsurvey-count">45,696 catalogue targets</p>
+        <p>Spectroscopy of low-mass stars detected in X-rays by eROSITA links their X-ray emission to rotation and optical activity indicators. The sample probes how stellar magnetic activity varies with age, stellar type, and composition.</p>
+        <p><strong>Selection.</strong> eROSITA stellar X-ray counterparts. The selection favours weak activity relative to stars of similar colour and also samples more active stars.</p>
+      </article>
+      <article id="S0406">
+        <h3>TESS main <span>(S0406)</span></h3>
+        <p class="subsurvey-count">364,794 catalogue targets</p>
+        <p>The main TESS sample prioritises stars by the quality of their oscillation measurements. Combining TESS light curves with 4MOST spectra will help estimate stellar masses and ages and test models of stellar evolution.</p>
+        <p><strong>Selection.</strong> TESS targets ranked by the availability and quality of their seismic measurements. Most have 10 &lt; <i>G</i> &lt; 12.</p>
+      </article>
+      <article id="S0407">
+        <h3>Open clusters <span>(S0407)</span></h3>
+        <p class="subsurvey-count">1,039 catalogue targets</p>
+        <p>Stars in 17 open clusters span the main sequence through the red giant phase. Comparing stars that formed together reveals how atomic diffusion and mixing alter the chemical abundances measured at their surfaces.</p>
+        <p><strong>Selection.</strong> Gaia DR3 stars within twice the cluster half-light radius, with a 2σ membership filter in proper motion and parallax. Brighter stars near the cluster centre receive priority.</p>
+      </article>
+      <article id="S0408">
+        <h3>Exoplanet hosts <span>(S0408)</span></h3>
+        <p class="subsurvey-count">3,216 catalogue targets</p>
+        <p>A uniform spectroscopic analysis of confirmed planet hosts and TESS candidate hosts will help establish how stellar properties relate to the kinds of planets that form around them.</p>
+        <p><strong>Selection.</strong> Confirmed hosts from ground- and space-based surveys, plus confirmed and candidate hosts from the TESS Objects of Interest catalogue.</p>
+      </article>
+      <article id="S0409">
+        <h3>Metal-poor disk and bulge <span>(S0409)</span></h3>
+        <p class="subsurvey-count">51,823 catalogue targets</p>
+        <p>Spectroscopic follow-up of metal-poor candidates selected using Gaia and Pristine data will help identify extremely metal-poor stars and search for remnants of the Milky Way’s earliest disk.</p>
+        <p><strong>Selection.</strong> Candidates with estimated [M/H] &lt; −1.5 from Gaia XP and Pristine catalogues. The initial selection uses no magnitude pre-cut.</p>
+      </article>
+      <article id="S0410">
+        <h3>PLATO southern field <span>(S0410)</span></h3>
+        <p class="subsurvey-count">192,609 catalogue targets</p>
+        <p>High-resolution spectra of stars in PLATO’s southern long-pointing field, mainly main-sequence stars and subgiants, will provide a uniform chemical baseline. Repeat observations will help identify binary stars.</p>
+        <p><strong>Selection.</strong> Stars in the LOPS2 field of the PLATO Input Catalogue. Table 1 gives <i>G</i> = 10.7–14.8 for 95% of the sample.</p>
+      </article>
+      <article id="S0411">
+        <h3>K2 <span>(S0411)</span></h3>
+        <p class="subsurvey-count">39,614 catalogue targets</p>
+        <p>This programme follows up red giants with reliably detected oscillations in K2 fields. Combining their oscillations with 4MOST spectroscopy links stellar masses and ages to chemical abundances.</p>
+        <p><strong>Selection.</strong> Red giants in K2 fields with reliably detected oscillations. Most have 10 &lt; <i>G</i> &lt; 14.5.</p>
+      </article>
+      <article id="S0412">
+        <h3>TESS priority <span>(S0412)</span></h3>
+        <p class="subsurvey-count">25,751 catalogue targets</p>
+        <p>This sample contains TESS stars with detected oscillations and an identified evolutionary stage. Its wide range of masses and compositions helps test how asteroseismic estimates depend on metallicity.</p>
+        <p><strong>Selection.</strong> TESS targets with detected oscillations and an assigned evolutionary stage. Most have 9 &lt; <i>G</i> &lt; 12.</p>
+      </article>
+      </div>
+    </div>
+    <figure class="subsurvey-magnitudes">
+      <div class="figure-row">
+        <img src="assets/observations-magnitudes-large.png" alt="Gaia G magnitude distributions for five of the larger 4MIDABLE-HR sub-surveys" width="1900" height="1721" loading="lazy">
+        <img src="assets/observations-magnitudes-value-added.png" alt="Gaia G magnitude distributions for four sub-surveys selected for complementary science" width="1899" height="1804" loading="lazy">
+      </div>
+      <figcaption>Gaia <i>G</i>-magnitude distributions for selected 4MIDABLE-HR sub-surveys. The panels use different vertical scales. <a href="https://arxiv.org/abs/2611.35043">Bergemann et al. 2026</a>, Figures 9 and 10.</figcaption>
+    </figure>
+  </section>
+</div>
+  </main>
+  <footer><p class="wrap">© M. Bergemann and T. Bensby, 2025</p></footer>
+</body>
+</html>

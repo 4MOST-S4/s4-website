@@ -1,0 +1,140 @@
+:root {
+  color-scheme: light;
+  --ink: #232536;
+  --link: #304477;
+  --rule: #dedfe6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+}
+h1, h2 { font-family: Georgia, serif; line-height: 1.14; }
+h1, h2, p, ul, figure { margin-top: 0; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.wrap { width: min(1120px, calc(100% - 2 * clamp(1rem, 5vw, 3rem))); margin-inline: auto; }
+.skip { position: absolute; z-index: 1; background: white; padding: .5rem; transform: translateY(-120%); }
+.skip:focus { transform: none; }
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding-block: .65rem;
+}
+.brand { font: bold 1.3rem Georgia, serif; color: var(--ink); text-decoration: none; }
+.site-nav ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding: 0; margin: 0; list-style: none; }
+.site-nav li a { display: inline-block; padding-block: .35rem; text-decoration: none; }
+.site-nav a[aria-current="page"] { color: var(--ink); font-weight: 700; text-decoration: underline; }
+.banner {
+  color: #fff;
+  background: linear-gradient(#080b1b66, #080b1b66), #10152b url("assets/milkyway.png") center 48% / cover no-repeat;
+  padding-block: clamp(2.5rem, 5.5vw, 4.5rem);
+}
+.banner h1 { margin: 0; font-size: clamp(2.15rem, 5.15vw, 4.25rem); }
+.banner:not(.banner-home) h1 { text-align: center; }
+.banner-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: start; gap: clamp(1.5rem, 3vw, 3rem); }
+.title-block { text-align: center; }
+.title-block h1 {
+  border: 5px solid white;
+  padding: clamp(1rem, 3.5vw, 3rem);
+  font-size: clamp(1.65rem, 4.3vw, 3.65rem);
+  line-height: 1.22;
+}
+.title-block p { margin: .85rem 0 0; font: 1.25rem/1.45 Georgia, serif; }
+.banner-science { font: clamp(1.15rem, 2.25vw, 1.65rem)/1.34 Georgia, serif; }
+.banner-science h2 { text-align: center; font-size: 1em; margin: .7em 0; }
+.banner-science p { margin-bottom: .65em; }
+.banner-science ul { list-style-type: square; padding-left: 1.15em; margin-bottom: 0; }
+.banner-science li + li { margin-top: .5em; }
+.page { padding-block: 2.25rem 3rem; }
+.page section + section { margin-top: 2.5rem; }
+.page h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: .75rem; }
+.overview { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; text-align: center; border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; }
+.overview h2 { font: 600 .95rem system-ui, sans-serif; text-transform: uppercase; }
+.prose { max-width: 72ch; }
+.feature-section {
+  background: #f0f2f8;
+  border-top: 2px solid #c9d1e4;
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
+}
+.feature-section > h2 { text-align: center; margin-bottom: 1.5rem; }
+.feature-section > .prose { margin-inline: auto; }
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 0;
+  margin-bottom: 1.5rem;
+  list-style: none;
+}
+.feature-grid > li + li { border-left: 1px solid #c9d1e4; padding-left: 1.5rem; }
+.feature-grid strong {
+  display: block;
+  margin-bottom: .45rem;
+  font: bold 1.23rem/1.2 Georgia, serif;
+  color: #27395e;
+}
+.feature-link { text-align: center; margin: 0; }
+.feature-link a { font-weight: 600; }
+@media (max-width: 860px) {
+  .feature-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .feature-grid > li + li { border-left: 0; border-top: 1px solid #c9d1e4; padding: 1rem 0 0; }
+}
+.figure-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.coverage-map { max-width: 46rem; margin-inline: auto; }
+.subsurvey-magnitudes { max-width: 52rem; margin: 1.5rem auto 0; }
+.subsurvey-profiles { margin-top: 2rem; }
+.subsurvey-list article { border-top: 1px solid var(--rule); padding: 1rem clamp(.75rem, 2vw, 1.25rem); }
+.subsurvey-list article:nth-child(even) { background: #f5f6fa; }
+.subsurvey-list h3 { font: bold 1.25rem/1.2 Georgia, serif; margin: 0 0 .35rem; }
+.subsurvey-list h3 span, .subsurvey-count { color: #43536b; font-size: .9rem; }
+.subsurvey-list h3 span { font-family: system-ui, sans-serif; font-weight: normal; }
+.subsurvey-count { font-weight: 600; margin-bottom: .65rem; }
+.subsurvey-list article p:last-child { margin-bottom: 0; }
+
+@media (min-width: 761px) {
+  .subsurvey-magnitudes .figure-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 761px) {
+  /* Align the heading with the plot below the image's blank top margin. */
+  .figure-row--chemical-evolution > div { padding-top: 12%; }
+}
+.home-survey-figure { max-width: 65.5rem; margin: 2.5rem auto 0; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; }
+@media (min-width: 761px) {
+  .figure-row--stellar { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+}
+section[aria-labelledby="galactic-structure"] > .prose { max-width: 90ch; }
+section[aria-labelledby="galactic-structure"] li + li { margin-top: .65rem; }
+.galactic-projections { margin-top: 1.5rem; }
+.galactic-projections ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; margin: 0; padding: 0; }
+.galactic-projections li strong { display: block; text-align: center; margin-bottom: .4rem; }
+@media (max-width: 760px) {
+  .galactic-projections ol { grid-template-columns: 1fr; }
+}
+
+figcaption { margin-top: .4rem; font-size: .9rem; }
+/* Bring the caption into the plot image's blank bottom margin. */
+.figure-row--chemical-evolution figcaption { margin-top: calc(.4rem - 6%); }
+table { width: 100%; max-width: 52rem; border-collapse: collapse; }
+caption { text-align: left; margin-bottom: .5rem; }
+th, td { padding: .55rem .65rem; border-bottom: 1px solid var(--rule); text-align: left; }
+th:last-child, td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+thead { background: #f3f4f8; }
+.members { columns: 3 12rem; margin-bottom: 0; padding-left: 1.25em; }
+.members li { break-inside: avoid; padding-bottom: .2rem; }
+footer { border-top: 1px solid var(--rule); padding-block: 1.1rem; font-size: .9rem; }
+footer p { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .banner-grid, .figure-row, .overview { grid-template-columns: 1fr; }
+  .overview { gap: .5rem; text-align: left; }
+  .banner-science h2 { text-align: left; }
+  .banner-science { max-width: 36rem; }
+}
